@@ -68,7 +68,7 @@ func NewPrometheusController(prometheusUrl string, queries map[string]string) Ro
 			end := time.Now()
 			start := end.Add(24 * time.Hour * -30)
 			promRange := prometheusV1.Range{Start: start, End: end, Step: 5 * time.Minute}
-			content, warnings, err := api.QueryRange(r.Context(), query, promRange)
+			content, warnings, _, err := api.QueryRange(r.Context(), query, promRange)
 			if err != nil {
 				w.WriteHeader(http.StatusInternalServerError)
 				_, _ = w.Write([]byte("Internal Server Error"))
