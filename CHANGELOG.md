@@ -2,6 +2,23 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.13.1](https://github.com/equinor/radix-prometheus-proxy/compare/v1.13.0..v1.13.1) - 2026-12-17
+
+### 🐛 Bug Fixes
+
+- *(chore)* Bump dependencies (#63) - ([d5827a5](https://github.com/equinor/radix-prometheus-proxy/commit/d5827a5c5bb3afa623b92b32f97bceb2885fe226)) by @nilsgstrabo in [#63](https://github.com/equinor/radix-prometheus-proxy/pull/63)
+
+
+### ⚙️ Miscellaneous Tasks
+
+- *(ci)* Update github workflows to latest version and pin to sha - ([858e5c7](https://github.com/equinor/radix-prometheus-proxy/commit/858e5c78b38e088046a4dc766bf843dccf2a6e60)) by @sveinpj in [#61](https://github.com/equinor/radix-prometheus-proxy/pull/61)
+
+- Add skill-creator from radix-internal (#62) - ([aab11fa](https://github.com/equinor/radix-prometheus-proxy/commit/aab11fa263447e45fb3d001bae375ea21a394231)) by @emirgens in [#62](https://github.com/equinor/radix-prometheus-proxy/pull/62)
+
+
+## New Contributors ❤️
+
+* @sveinpj made their first contribution in [#61](https://github.com/equinor/radix-prometheus-proxy/pull/61)
 ## [1.13.0](https://github.com/equinor/radix-prometheus-proxy/compare/v1.12.0..v1.13.0) - 2026-03-06
 
 ### 🚀 Features
