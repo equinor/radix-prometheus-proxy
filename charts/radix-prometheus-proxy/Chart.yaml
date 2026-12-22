@@ -11,5 +11,5 @@ home: radix.equinor.com
 sources:
   - https://github.com/equinor/radix-prometheus-proxy
 maintainers:
-  - name: Omnia Radix
+  - name: Radix Development Team
     email: Radix@StatoilSRM.onmicrosoft.com
